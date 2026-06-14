@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's Your Freeze Pattern? | Quiz</title>
+    <meta
+      name="description"
+      content="Answer 8 quick questions to discover the hidden pattern that keeps stopping you right before action."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body>
+    <canvas id="symbol-camo-bg" aria-hidden="true"></canvas>
+    <div class="background-overlay" aria-hidden="true"></div>
+
+    <main class="quiz-shell">
+      <header class="quiz-header">
+        <a class="back-link" href="index.html">Freeze-to-Action</a>
+        <div class="quiz-header-status">
+          <span>PATTERN SCAN</span>
+          <strong data-progress-label>INTRO</strong>
+        </div>
+      </header>
+
+      <section class="quiz-layout quiz-layout-single" aria-labelledby="quiz-title">
+        <section class="quiz-panel">
+          <div class="progress-shell" aria-label="Quiz progress">
+            <div class="progress-meta">
+              <span data-step-label>Briefing</span>
+              <span data-progress-percent>0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-progress-fill></div>
+            </div>
+          </div>
+
+          <article class="quiz-card-full" data-quiz-screen>
+            <p class="eyebrow">What's Your Freeze Pattern?</p>
+            <h1 id="quiz-title">You know what you should do.</h1>
+            <div class="intro-copy">
+              <p>Apply.</p>
+              <p>Launch.</p>
+              <p>Send the message.</p>
+              <p>Make the call.</p>
+              <p>Start the project.</p>
+            </div>
+            <h2>So why don't you?</h2>
+            <p class="quiz-description">
+              Answer 8 quick questions to discover the hidden pattern that keeps stopping you
+              right before action.
+            </p>
+            <button class="primary-cta" type="button" data-begin-quiz>Start Pattern Scan</button>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="ascii-camo-background.js"></script>
+    <script src="quiz.js"></script>
+  </body>
+</html>

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Freeze-to-Action | What's Your Freeze Pattern?</title>
+    <meta
+      name="description"
+      content="A short diagnostic quiz for men who know what to do, then freeze when action becomes real."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="symbol-camo-bg" aria-hidden="true"></canvas>
+    <div class="background-overlay" aria-hidden="true"></div>
+
+    <main class="page-shell">
+      <section class="hero section-frame" aria-labelledby="hero-title">
+        <div class="hud-topline">
+          <span>PATTERN SCAN</span>
+          <span>GRID 37.812 / -122.401</span>
+          <span>ACTION WINDOW: OPEN</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Freeze-to-Action diagnostic</p>
+            <h1 id="hero-title">You're not lazy. You're frozen.</h1>
+            <p class="subheadline">
+              Your system locks up right before action. Find your freeze pattern, then break it
+              with one controlled move.
+            </p>
+
+            <div class="hero-actions">
+              <a class="primary-cta" href="quiz.html">Find Your Freeze Pattern</a>
+              <button class="secondary-cta" type="button" data-scroll-target="#freeze-loop">
+                View the Freeze Loop
+              </button>
+            </div>
+
+            <p class="microcopy">
+              No hype. No fearless fantasy. Just the point where action stops.
+            </p>
+          </div>
+
+          <aside class="briefing-panel" aria-label="Freeze status briefing">
+            <div class="scan-bar" aria-hidden="true"></div>
+            <div class="panel-header">
+              <span>SYSTEM BRIEF</span>
+              <strong>STATUS: HOLDING</strong>
+            </div>
+
+            <div class="status-grid">
+              <div>
+                <span>SYSTEM STATUS</span>
+                <strong>FROZEN</strong>
+              </div>
+              <div>
+                <span>THREAT</span>
+                <strong>AVOIDANCE LOOP</strong>
+              </div>
+              <div>
+                <span>NEXT MOVE</span>
+                <strong>DIAGNOSE PATTERN</strong>
+              </div>
+              <div>
+                <span>REPORT</span>
+                <strong>PERSONALIZED PDF</strong>
+              </div>
+            </div>
+
+            <div class="quiz-card" data-quiz-card aria-live="polite">
+              <span class="quiz-progress">Question 1 of 7</span>
+              <h2>What usually happens right before you delay?</h2>
+              <div class="quiz-options">
+                <button type="button">I look for more information.</button>
+                <button type="button">I make the plan cleaner.</button>
+                <button type="button">I wait until the risk feels smaller.</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-block" id="patterns" aria-labelledby="patterns-title">
+        <div class="section-heading">
+          <p class="eyebrow">FREEZE LOOP DETECTED</p>
+          <h2 id="patterns-title">Five ways action gets delayed.</h2>
+          <p>
+            The quiz identifies the pattern underneath the delay. Not a personality label. A failure
+            point you can interrupt.
+          </p>
+        </div>
+
+        <div class="pattern-grid">
+          <article class="pattern-card">
+            <div class="card-topline">
+              <span>PATTERN: OVERTHINKER</span>
+              <span class="risk risk-high">RISK 84</span>
+            </div>
+            <h3>Turns decisions into analysis loops.</h3>
+            <p><strong>MASK:</strong> being careful</p>
+            <p><strong>FAIL POINT:</strong> no action taken</p>
+            <span class="status-label">STATUS: HOLDING</span>
+          </article>
+
+          <article class="pattern-card">
+            <div class="card-topline">
+              <span>PATTERN: AVOIDANT PLANNER</span>
+              <span class="risk risk-mid">RISK 76</span>
+            </div>
+            <h3>Improves the plan until contact disappears.</h3>
+            <p><strong>MASK:</strong> getting prepared</p>
+            <p><strong>FAIL POINT:</strong> plan replaces move</p>
+            <span class="status-label">STATUS: LOOPING</span>
+          </article>
+
+          <article class="pattern-card">
+            <div class="card-topline">
+              <span>PATTERN: APPROVAL-FROZEN</span>
+              <span class="risk risk-mid">RISK 72</span>
+            </div>
+            <h3>Waits for external permission to act.</h3>
+            <p><strong>MASK:</strong> checking the room</p>
+            <p><strong>FAIL POINT:</strong> self-trust outsourced</p>
+            <span class="status-label">STATUS: WATCHING</span>
+          </article>
+
+          <article class="pattern-card">
+            <div class="card-topline">
+              <span>PATTERN: FAILURE-PROOFER</span>
+              <span class="risk risk-high">RISK 81</span>
+            </div>
+            <h3>Tries to remove risk before taking contact.</h3>
+            <p><strong>MASK:</strong> being smart</p>
+            <p><strong>FAIL POINT:</strong> proof demanded first</p>
+            <span class="status-label">STATUS: LOCKED</span>
+          </article>
+
+          <article class="pattern-card pattern-card-wide">
+            <div class="card-topline">
+              <span>PATTERN: COMFORT ESCAPER</span>
+              <span class="risk risk-low">RISK 69</span>
+            </div>
+            <h3>Escapes the action window through low-friction relief.</h3>
+            <p><strong>MASK:</strong> taking a break</p>
+            <p><strong>FAIL POINT:</strong> urgency dissolves</p>
+            <span class="status-label">STATUS: DRIFTING</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block route-section" id="freeze-loop" aria-labelledby="loop-title">
+        <div class="section-heading">
+          <p class="eyebrow">ACTION PROTOCOL</p>
+          <h2 id="loop-title">The route splits at the first move.</h2>
+          <p>
+            Fear is not the problem. Freezing is. The system changes when action creates evidence.
+          </p>
+        </div>
+
+        <div class="route-grid">
+          <article class="route-card route-warning">
+            <div class="panel-header">
+              <span>BAD LOOP</span>
+              <strong>WARNING</strong>
+            </div>
+            <div class="node-chain" aria-label="Bad loop route">
+              <span>Fear</span>
+              <span>Freeze</span>
+              <span>Avoidance</span>
+              <span>Temporary Relief</span>
+              <span>More Fear</span>
+            </div>
+          </article>
+
+          <article class="route-card route-clear">
+            <div class="panel-header">
+              <span>ACTION ROUTE</span>
+              <strong>EVIDENCE BUILDING</strong>
+            </div>
+            <div class="node-chain" aria-label="Action route">
+              <span>Fear</span>
+              <span>Small Action</span>
+              <span>Evidence</span>
+              <span>Confidence</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block sequence-section" aria-labelledby="sequence-title">
+        <div class="section-heading">
+          <p class="eyebrow">NEXT STEP REQUIRED</p>
+          <h2 id="sequence-title">A smaller route out.</h2>
+          <p>You don't need more time. You need a smaller move.</p>
+        </div>
+
+        <div class="sequence-grid">
+          <article>
+            <span>01 SCAN</span>
+            <h3>Take the quiz.</h3>
+            <p>Answer from the moment action becomes real, not from the plan in your head.</p>
+          </article>
+          <article>
+            <span>02 IDENTIFY</span>
+            <h3>Find your freeze pattern.</h3>
+            <p>See the exact delay loop that keeps showing up before the next move.</p>
+          </article>
+          <article>
+            <span>03 INTERRUPT</span>
+            <h3>Use one controlled action.</h3>
+            <p>Break the freeze by making contact with the task before readiness arrives.</p>
+          </article>
+          <article>
+            <span>04 REPEAT</span>
+            <h3>Build proof.</h3>
+            <p>Confidence is not a feeling you wait for. It is proof you collect.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta section-frame" aria-labelledby="final-title">
+        <div class="confirmation-panel">
+          <p class="eyebrow">MISSION CONFIRMATION</p>
+          <h2 id="final-title">Your freeze has a pattern.</h2>
+          <p>Once you see it, you can interrupt it.</p>
+          <div class="hero-actions">
+            <a class="primary-cta" href="quiz.html">Find Your Freeze Pattern</a>
+            <a class="secondary-cta" href="product.html">View the Repair Kit</a>
+          </div>
+          <span>No hype. No personality labels. Just the pattern that keeps stopping you.</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="ascii-camo-background.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
