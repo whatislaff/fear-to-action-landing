@@ -657,3 +657,114 @@ body::after {
   line-height: 1.45;
 }
 .spam-hint strong { color: #FFD400; }
+
+/* ===================== layout polish v2 ===================== */
+/* one consistent pill style for every eyebrow */
+.eyebrow,
+.section-heading .eyebrow,
+.text-panel .eyebrow,
+.offer-card .eyebrow {
+  width: fit-content;
+  padding: 8px 18px !important;
+  font-family: var(--sans) !important;
+  font-size: 0.78rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.06em !important;
+  line-height: 1.2;
+}
+
+/* headlines: Polish diacritics need air between lines */
+h1 { line-height: 1.02; overflow-wrap: normal; hyphens: manual; }
+h2 { line-height: 1.06; }
+.hero h1, .product-page h1 { text-wrap: balance; }
+
+/* bad loop / action path: vertical ladder instead of squeezed row */
+.route-card { min-height: 0; display: flex; flex-direction: column; }
+.node-chain,
+.route-clear .node-chain {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 22px;
+  margin-top: 26px;
+}
+.node-chain span {
+  min-height: 0;
+  padding: 14px 18px;
+  font-size: 1.05rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.node-chain span:not(:last-child)::after {
+  content: "";
+  top: calc(100% + 4px);
+  left: 50%;
+  width: 3px;
+  height: 14px;
+  opacity: 1;
+  transform: translateX(-50%);
+}
+.route-warning .node-chain span:not(:last-child)::after { background: #fff; }
+.route-clear .node-chain span:not(:last-child)::after { background: #FFD400; }
+
+/* stray yellow block in the final CTA */
+.confirmation-panel::before { display: none !important; }
+
+/* product hero headline was too big for the long Polish line */
+.product-page h1,
+.sales-page h1 {
+  max-width: 14em;
+  font-size: clamp(2rem, 3.1vw, 2.9rem);
+  line-height: 1.04;
+}
+
+/* "Co się zmienia" cards: text at the top, no empty slab */
+.outcome-grid article {
+  min-height: 0;
+  align-items: start;
+  padding: 18px;
+}
+
+/* pattern-card labels: keep the name on one line where possible */
+.pattern-card .card-topline span,
+.pattern-card header span { letter-spacing: 0.02em; }
+
+@media (max-width: 760px) {
+  h1 { font-size: clamp(2.3rem, 11vw, 3.4rem) !important; line-height: 1.04; }
+  .product-page h1,
+  .sales-page h1 { font-size: clamp(1.9rem, 8.6vw, 2.6rem) !important; overflow-wrap: normal; }
+  .product-page h2, .product-page h3 { overflow-wrap: normal; }
+  h2 { line-height: 1.08; }
+  .sequence-grid article,
+  .step-grid article,
+  .module-grid article { min-height: 0 !important; }
+  .sequence-grid article h3,
+  .step-grid article h3,
+  .module-grid article h3 { margin-top: 18px; }
+  .outcome-grid-compact { grid-template-columns: 1fr; }
+  .site-nav a, .quiz-nav a, nav a { white-space: nowrap; }
+}
+.nb { white-space: nowrap; }
+@media (max-width: 760px) {
+  .nb { white-space: normal; }
+  .product-page h1, .sales-page h1 { overflow-wrap: break-word; }
+  .product-hero > *, .hero > * { min-width: 0; }
+}
+
+/* quiz polish */
+.answer-option:hover span,
+.answer-option.is-selected span,
+.answer-option:focus-visible span {
+  border-color: #000 !important;
+  background: #000 !important;
+  color: #FFD400 !important;
+}
+.quiz-header-status { white-space: nowrap; display: inline-flex; gap: 8px; align-items: center; }
+.pdf-form, .pdf-form-gate { min-height: 0 !important; align-content: start; }
+@media (max-width: 760px) {
+  .quiz-panel h1,
+  .email-gate h1,
+  .result-page h1 { font-size: clamp(1.75rem, 8.2vw, 2.3rem) !important; line-height: 1.08; }
+  .quiz-header { flex-wrap: wrap; gap: 10px; }
+}
+.quiz-header-status { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; }
