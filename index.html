@@ -1,14 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Freeze-to-Action | What's Your Freeze Pattern?</title>
+    <title>Freeze-to-Action | Jaki jest Twój wzorzec zamrożenia?</title>
     <meta
       name="description"
-      content="A short diagnostic quiz for men who know what to do, then freeze when action becomes real."
+      content="Krótki quiz diagnostyczny dla facetów, którzy wiedzą, co zrobić, a potem zamierają, gdy przychodzi do działania."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="noir-theme.css" />
   </head>
   <body>
     <canvas id="symbol-camo-bg" aria-hidden="true"></canvas>
@@ -17,65 +21,88 @@
     <main class="page-shell">
       <section class="hero section-frame" aria-labelledby="hero-title">
         <div class="hud-topline">
-          <span>PATTERN SCAN</span>
+          <span>SKAN WZORCA</span>
           <span>GRID 37.812 / -122.401</span>
-          <span>ACTION WINDOW: OPEN</span>
+          <span>OKNO DZIAŁANIA: OTWARTE</span>
         </div>
 
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">Freeze-to-Action diagnostic</p>
-            <h1 id="hero-title">You're not lazy. You're frozen.</h1>
+            <div class="agent-bust" aria-hidden="true"><svg viewBox="200 520 680 760" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="agDots" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="8" cy="8" r="3.4" fill="#FFD400"/></pattern>
+<clipPath id="agFace"><path d="M330 760 Q320 1080 540 1150 Q760 1080 750 760 Z"/></clipPath>
+</defs>
+<path d="M150 1300 Q170 1250 360 1160 L540 1230 L720 1160 Q910 1250 930 1300 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<path d="M360 1160 L450 1020 L540 1230 Z" fill="#111" stroke="#FFD400" stroke-width="6"/>
+<path d="M720 1160 L630 1020 L540 1230 Z" fill="#000" stroke="#FFD400" stroke-width="6"/>
+<path d="M330 760 Q320 1080 540 1150 Q760 1080 750 760 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<g clip-path="url(#agFace)"><g class="agent-lit">
+<path d="M100 740 L560 740 Q520 900 580 960 Q520 1000 560 1160 L100 1160 Z" fill="#FFD400"/>
+<path d="M560 740 Q520 900 580 960 Q520 1000 560 1160 L640 1160 Q600 1000 660 960 Q600 900 640 740 Z" fill="url(#agDots)"/>
+</g></g>
+<g class="agent-eye"><path d="M400 880 Q450 850 500 880 Q450 900 400 880 Z" fill="#fff" stroke="#000" stroke-width="7"/><circle cx="455" cy="878" r="13" fill="#000"/></g>
+<path d="M590 882 Q630 866 670 882" stroke="#FFD400" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle class="agent-glint" cx="632" cy="880" r="7" fill="#fff"/>
+<path class="agent-brow" d="M390 840 Q450 810 510 838" stroke="#000" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M540 900 L515 990 L560 995" stroke="#000" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M470 1060 L560 1050" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+<path d="M560 1050 L640 1062" stroke="#FFD400" stroke-width="6" stroke-linecap="round"/>
+<path d="M250 780 Q540 720 830 780 Q840 810 540 800 Q240 810 250 780 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<path d="M360 775 Q350 610 400 570 Q540 530 680 570 Q730 610 720 775 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<path d="M362 720 L718 720" stroke="#FFD400" stroke-width="6"/>
+</svg></div>
+            <p class="eyebrow">Diagnoza Freeze-to-Action</p>
+            <h1 id="hero-title">Nie jesteś leniwy. Jesteś zamrożony.</h1>
             <p class="subheadline">
-              Your system locks up right before action. Find your freeze pattern, then break it
-              with one controlled move.
+              Twój system blokuje się tuż przed działaniem. Znajdź swój wzorzec zamrożenia i przełam go jednym kontrolowanym ruchem.
             </p>
 
             <div class="hero-actions">
-              <a class="primary-cta" href="quiz.html">Find Your Freeze Pattern</a>
+              <a class="primary-cta" href="quiz.html">Znajdź swój wzorzec zamrożenia</a>
               <button class="secondary-cta" type="button" data-scroll-target="#freeze-loop">
-                View the Freeze Loop
+                Zobacz pętlę zamrożenia
               </button>
             </div>
 
             <p class="microcopy">
-              No hype. No fearless fantasy. Just the point where action stops.
+              Bez hype'u. Bez bajek o nieustraszoności. Tylko moment, w którym działanie staje.
             </p>
           </div>
 
-          <aside class="briefing-panel" aria-label="Freeze status briefing">
+          <aside class="briefing-panel" aria-label="Raport statusu zamrożenia">
             <div class="scan-bar" aria-hidden="true"></div>
             <div class="panel-header">
-              <span>SYSTEM BRIEF</span>
-              <strong>STATUS: HOLDING</strong>
+              <span>RAPORT SYSTEMU</span>
+              <strong>STATUS: WSTRZYMANY</strong>
             </div>
 
             <div class="status-grid">
               <div>
-                <span>SYSTEM STATUS</span>
-                <strong>FROZEN</strong>
+                <span>STATUS SYSTEMU</span>
+                <strong>ZAMROŻONY</strong>
               </div>
               <div>
-                <span>THREAT</span>
-                <strong>AVOIDANCE LOOP</strong>
+                <span>ZAGROŻENIE</span>
+                <strong>PĘTLA UNIKANIA</strong>
               </div>
               <div>
-                <span>NEXT MOVE</span>
-                <strong>DIAGNOSE PATTERN</strong>
+                <span>NASTĘPNY RUCH</span>
+                <strong>ZDIAGNOZUJ WZORZEC</strong>
               </div>
               <div>
-                <span>REPORT</span>
-                <strong>PERSONALIZED PDF</strong>
+                <span>RAPORT</span>
+                <strong>SPERSONALIZOWANY PDF</strong>
               </div>
             </div>
 
             <div class="quiz-card" data-quiz-card aria-live="polite">
-              <span class="quiz-progress">Question 1 of 7</span>
-              <h2>What usually happens right before you delay?</h2>
+              <span class="quiz-progress">Pytanie 1 z 8</span>
+              <h2>Co zwykle dzieje się tuż przed tym, jak odkładasz?</h2>
               <div class="quiz-options">
-                <button type="button">I look for more information.</button>
-                <button type="button">I make the plan cleaner.</button>
-                <button type="button">I wait until the risk feels smaller.</button>
+                <button type="button">Szukam więcej informacji.</button>
+                <button type="button">Dopracowuję plan.</button>
+                <button type="button">Czekam, aż ryzyko wyda się mniejsze.</button>
               </div>
             </div>
           </aside>
@@ -84,106 +111,105 @@
 
       <section class="section-block" id="patterns" aria-labelledby="patterns-title">
         <div class="section-heading">
-          <p class="eyebrow">FREEZE LOOP DETECTED</p>
-          <h2 id="patterns-title">Five ways action gets delayed.</h2>
+          <p class="eyebrow">WYKRYTO PĘTLĘ ZAMROŻENIA</p>
+          <h2 id="patterns-title">Pięć sposobów, w jakie odkładasz działanie.</h2>
           <p>
-            The quiz identifies the pattern underneath the delay. Not a personality label. A failure
-            point you can interrupt.
+            Quiz pokazuje wzorzec, który stoi za odkładaniem. To nie etykieta osobowości, tylko punkt awarii, który da się przerwać.
           </p>
         </div>
 
         <div class="pattern-grid">
           <article class="pattern-card">
             <div class="card-topline">
-              <span>PATTERN: OVERTHINKER</span>
-              <span class="risk risk-high">RISK 84</span>
+              <span>WZORZEC: WIECZNY ANALITYK</span>
+              <span class="risk risk-high">RYZYKO  84</span>
             </div>
-            <h3>Turns decisions into analysis loops.</h3>
-            <p><strong>MASK:</strong> being careful</p>
-            <p><strong>FAIL POINT:</strong> no action taken</p>
-            <span class="status-label">STATUS: HOLDING</span>
+            <h3>Zamienia decyzje w pętle analizy.</h3>
+            <p><strong>MASKA:</strong> ostrożność</p>
+            <p><strong>PUNKT AWARII:</strong> zero działania</p>
+            <span class="status-label">STATUS: WSTRZYMANY</span>
           </article>
 
           <article class="pattern-card">
             <div class="card-topline">
-              <span>PATTERN: AVOIDANT PLANNER</span>
-              <span class="risk risk-mid">RISK 76</span>
+              <span>WZORZEC: PLANISTA-UCIEKINIER</span>
+              <span class="risk risk-mid">RYZYKO  76</span>
             </div>
-            <h3>Improves the plan until contact disappears.</h3>
-            <p><strong>MASK:</strong> getting prepared</p>
-            <p><strong>FAIL POINT:</strong> plan replaces move</p>
-            <span class="status-label">STATUS: LOOPING</span>
+            <h3>Ulepsza plan, aż kontakt z rzeczywistością znika.</h3>
+            <p><strong>MASKA:</strong> przygotowania</p>
+            <p><strong>PUNKT AWARII:</strong> plan zastępuje ruch</p>
+            <span class="status-label">STATUS: W PĘTLI</span>
           </article>
 
           <article class="pattern-card">
             <div class="card-topline">
-              <span>PATTERN: APPROVAL-FROZEN</span>
-              <span class="risk risk-mid">RISK 72</span>
+              <span>WZORZEC: ZAMROŻONY OCENĄ</span>
+              <span class="risk risk-mid">RYZYKO  72</span>
             </div>
-            <h3>Waits for external permission to act.</h3>
-            <p><strong>MASK:</strong> checking the room</p>
-            <p><strong>FAIL POINT:</strong> self-trust outsourced</p>
-            <span class="status-label">STATUS: WATCHING</span>
+            <h3>Czeka na cudze pozwolenie, żeby działać.</h3>
+            <p><strong>MASKA:</strong> badanie nastrojów</p>
+            <p><strong>PUNKT AWARII:</strong> zaufanie do siebie oddane innym</p>
+            <span class="status-label">STATUS: OBSERWUJE</span>
           </article>
 
           <article class="pattern-card">
             <div class="card-topline">
-              <span>PATTERN: FAILURE-PROOFER</span>
-              <span class="risk risk-high">RISK 81</span>
+              <span>WZORZEC: ASEKURANT</span>
+              <span class="risk risk-high">RYZYKO  81</span>
             </div>
-            <h3>Tries to remove risk before taking contact.</h3>
-            <p><strong>MASK:</strong> being smart</p>
-            <p><strong>FAIL POINT:</strong> proof demanded first</p>
-            <span class="status-label">STATUS: LOCKED</span>
+            <h3>Próbuje usunąć ryzyko, zanim w ogóle zacznie.</h3>
+            <p><strong>MASKA:</strong> rozsądek</p>
+            <p><strong>PUNKT AWARII:</strong> najpierw żąda dowodu</p>
+            <span class="status-label">STATUS: ZABLOKOWANY</span>
           </article>
 
           <article class="pattern-card pattern-card-wide">
             <div class="card-topline">
-              <span>PATTERN: COMFORT ESCAPER</span>
-              <span class="risk risk-low">RISK 69</span>
+              <span>WZORZEC: UCIEKINIER W KOMFORT</span>
+              <span class="risk risk-low">RYZYKO  69</span>
             </div>
-            <h3>Escapes the action window through low-friction relief.</h3>
-            <p><strong>MASK:</strong> taking a break</p>
-            <p><strong>FAIL POINT:</strong> urgency dissolves</p>
-            <span class="status-label">STATUS: DRIFTING</span>
+            <h3>Ucieka z okna działania w łatwą ulgę.</h3>
+            <p><strong>MASKA:</strong> chwila przerwy</p>
+            <p><strong>PUNKT AWARII:</strong> pilność się rozmywa</p>
+            <span class="status-label">STATUS: DRYFUJE</span>
           </article>
         </div>
       </section>
 
       <section class="section-block route-section" id="freeze-loop" aria-labelledby="loop-title">
         <div class="section-heading">
-          <p class="eyebrow">ACTION PROTOCOL</p>
-          <h2 id="loop-title">The route splits at the first move.</h2>
+          <p class="eyebrow">PROTOKÓŁ DZIAŁANIA</p>
+          <h2 id="loop-title">Droga rozwidla się przy pierwszym ruchu.</h2>
           <p>
-            Fear is not the problem. Freezing is. The system changes when action creates evidence.
+            Problemem nie jest strach, tylko zamrożenie. System się zmienia, kiedy działanie daje dowody.
           </p>
         </div>
 
         <div class="route-grid">
           <article class="route-card route-warning">
             <div class="panel-header">
-              <span>BAD LOOP</span>
-              <strong>WARNING</strong>
+              <span>ZŁA PĘTLA</span>
+              <strong>OSTRZEŻENIE</strong>
             </div>
-            <div class="node-chain" aria-label="Bad loop route">
-              <span>Fear</span>
-              <span>Freeze</span>
-              <span>Avoidance</span>
-              <span>Temporary Relief</span>
-              <span>More Fear</span>
+            <div class="node-chain" aria-label="Zła pętla">
+              <span>Strach</span>
+              <span>Zamrożenie</span>
+              <span>Unikanie</span>
+              <span>Chwilowa ulga</span>
+              <span>Więcej strachu</span>
             </div>
           </article>
 
           <article class="route-card route-clear">
             <div class="panel-header">
-              <span>ACTION ROUTE</span>
-              <strong>EVIDENCE BUILDING</strong>
+              <span>ŚCIEŻKA DZIAŁANIA</span>
+              <strong>ZBIERANIE DOWODÓW</strong>
             </div>
-            <div class="node-chain" aria-label="Action route">
-              <span>Fear</span>
-              <span>Small Action</span>
-              <span>Evidence</span>
-              <span>Confidence</span>
+            <div class="node-chain" aria-label="Ścieżka działania">
+              <span>Strach</span>
+              <span>Mały ruch</span>
+              <span>Dowód</span>
+              <span>Pewność siebie</span>
             </div>
           </article>
         </div>
@@ -191,45 +217,45 @@
 
       <section class="section-block sequence-section" aria-labelledby="sequence-title">
         <div class="section-heading">
-          <p class="eyebrow">NEXT STEP REQUIRED</p>
-          <h2 id="sequence-title">A smaller route out.</h2>
-          <p>You don't need more time. You need a smaller move.</p>
+          <p class="eyebrow">WYMAGANY NASTĘPNY KROK</p>
+          <h2 id="sequence-title">Mniejsza droga wyjścia.</h2>
+          <p>Nie potrzebujesz więcej czasu. Potrzebujesz mniejszego ruchu.</p>
         </div>
 
         <div class="sequence-grid">
           <article>
-            <span>01 SCAN</span>
-            <h3>Take the quiz.</h3>
-            <p>Answer from the moment action becomes real, not from the plan in your head.</p>
+            <span>01 SKAN</span>
+            <h3>Zrób quiz.</h3>
+            <p>Odpowiadaj z perspektywy chwili, kiedy trzeba działać naprawdę, a nie planu w głowie.</p>
           </article>
           <article>
-            <span>02 IDENTIFY</span>
-            <h3>Find your freeze pattern.</h3>
-            <p>See the exact delay loop that keeps showing up before the next move.</p>
+            <span>02 ROZPOZNAJ</span>
+            <h3>Znajdź swój wzorzec zamrożenia.</h3>
+            <p>Zobacz dokładnie tę pętlę odkładania, która wraca przed każdym kolejnym ruchem.</p>
           </article>
           <article>
-            <span>03 INTERRUPT</span>
-            <h3>Use one controlled action.</h3>
-            <p>Break the freeze by making contact with the task before readiness arrives.</p>
+            <span>03 PRZERWIJ</span>
+            <h3>Wykonaj jeden kontrolowany ruch.</h3>
+            <p>Przełam zamrożenie, dotykając zadania, zanim poczujesz się gotowy.</p>
           </article>
           <article>
-            <span>04 REPEAT</span>
-            <h3>Build proof.</h3>
-            <p>Confidence is not a feeling you wait for. It is proof you collect.</p>
+            <span>04 POWTARZAJ</span>
+            <h3>Zbieraj dowody.</h3>
+            <p>Pewność siebie to nie uczucie, na które się czeka. To dowody, które się zbiera.</p>
           </article>
         </div>
       </section>
 
       <section class="final-cta section-frame" aria-labelledby="final-title">
         <div class="confirmation-panel">
-          <p class="eyebrow">MISSION CONFIRMATION</p>
-          <h2 id="final-title">Your freeze has a pattern.</h2>
-          <p>Once you see it, you can interrupt it.</p>
+          <p class="eyebrow">POTWIERDZENIE MISJI</p>
+          <h2 id="final-title">Twoje zamrożenie ma wzorzec.</h2>
+          <p>Kiedy go zobaczysz, możesz go przerwać.</p>
           <div class="hero-actions">
-            <a class="primary-cta" href="quiz.html">Find Your Freeze Pattern</a>
-            <a class="secondary-cta" href="product.html">View the Repair Kit</a>
+            <a class="primary-cta" href="quiz.html">Znajdź swój wzorzec zamrożenia</a>
+            <a class="secondary-cta" href="product.html">Zobacz Zestaw Naprawczy</a>
           </div>
-          <span>No hype. No personality labels. Just the pattern that keeps stopping you.</span>
+          <span>Bez hype'u. Bez etykiet osobowości. Tylko wzorzec, który ciągle cię zatrzymuje.</span>
         </div>
       </section>
     </main>

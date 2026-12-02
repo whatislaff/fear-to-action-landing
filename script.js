@@ -43,3 +43,14 @@ scrollButtons.forEach((button) => {
     target?.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 });
+
+// Mini-quiz on the main page: any answer starts the full quiz
+document.querySelectorAll("[data-quiz-card] .quiz-options button").forEach((button) => {
+  button.addEventListener("click", () => {
+    quizCard?.classList.add("is-active");
+    button.classList.add("is-selected");
+    setTimeout(() => {
+      window.location.href = "quiz.html?start=1";
+    }, 220);
+  });
+});

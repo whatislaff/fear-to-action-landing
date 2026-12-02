@@ -1,15 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>What's Your Freeze Pattern? | Quiz</title>
+    <title>Jaki jest Twój wzorzec zamrożenia? | Quiz</title>
     <meta
       name="description"
-      content="Answer 8 quick questions to discover the hidden pattern that keeps stopping you right before action."
+      content="Odpowiedz na 8 krótkich pytań i odkryj ukryty wzorzec, który zatrzymuje cię tuż przed działaniem."
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="quiz.css" />
+    <link rel="stylesheet" href="noir-theme.css" />
   </head>
   <body>
     <canvas id="symbol-camo-bg" aria-hidden="true"></canvas>
@@ -19,16 +23,16 @@
       <header class="quiz-header">
         <a class="back-link" href="index.html">Freeze-to-Action</a>
         <div class="quiz-header-status">
-          <span>PATTERN SCAN</span>
-          <strong data-progress-label>INTRO</strong>
+          <span>SKAN WZORCA</span>
+          <strong data-progress-label>START</strong>
         </div>
       </header>
 
       <section class="quiz-layout quiz-layout-single" aria-labelledby="quiz-title">
         <section class="quiz-panel">
-          <div class="progress-shell" aria-label="Quiz progress">
+          <div class="progress-shell" aria-label="Postęp quizu">
             <div class="progress-meta">
-              <span data-step-label>Briefing</span>
+              <span data-step-label>Odprawa</span>
               <span data-progress-percent>0%</span>
             </div>
             <div class="progress-track">
@@ -37,21 +41,44 @@
           </div>
 
           <article class="quiz-card-full" data-quiz-screen>
-            <p class="eyebrow">What's Your Freeze Pattern?</p>
-            <h1 id="quiz-title">You know what you should do.</h1>
+            <div class="agent-bust" aria-hidden="true"><svg viewBox="200 520 680 760" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="agDots" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="8" cy="8" r="3.4" fill="#FFD400"/></pattern>
+<clipPath id="agFace"><path d="M330 760 Q320 1080 540 1150 Q760 1080 750 760 Z"/></clipPath>
+</defs>
+<path d="M150 1300 Q170 1250 360 1160 L540 1230 L720 1160 Q910 1250 930 1300 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<path d="M360 1160 L450 1020 L540 1230 Z" fill="#111" stroke="#FFD400" stroke-width="6"/>
+<path d="M720 1160 L630 1020 L540 1230 Z" fill="#000" stroke="#FFD400" stroke-width="6"/>
+<path d="M330 760 Q320 1080 540 1150 Q760 1080 750 760 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<g clip-path="url(#agFace)"><g class="agent-lit">
+<path d="M100 740 L560 740 Q520 900 580 960 Q520 1000 560 1160 L100 1160 Z" fill="#FFD400"/>
+<path d="M560 740 Q520 900 580 960 Q520 1000 560 1160 L640 1160 Q600 1000 660 960 Q600 900 640 740 Z" fill="url(#agDots)"/>
+</g></g>
+<g class="agent-eye"><path d="M400 880 Q450 850 500 880 Q450 900 400 880 Z" fill="#fff" stroke="#000" stroke-width="7"/><circle cx="455" cy="878" r="13" fill="#000"/></g>
+<path d="M590 882 Q630 866 670 882" stroke="#FFD400" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle class="agent-glint" cx="632" cy="880" r="7" fill="#fff"/>
+<path class="agent-brow" d="M390 840 Q450 810 510 838" stroke="#000" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M540 900 L515 990 L560 995" stroke="#000" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M470 1060 L560 1050" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+<path d="M560 1050 L640 1062" stroke="#FFD400" stroke-width="6" stroke-linecap="round"/>
+<path d="M250 780 Q540 720 830 780 Q840 810 540 800 Q240 810 250 780 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<path d="M360 775 Q350 610 400 570 Q540 530 680 570 Q730 610 720 775 Z" fill="#000" stroke="#FFD400" stroke-width="8"/>
+<path d="M362 720 L718 720" stroke="#FFD400" stroke-width="6"/>
+</svg></div>
+            <p class="eyebrow">Jaki jest Twój wzorzec zamrożenia?</p>
+            <h1 id="quiz-title">Wiesz, co powinieneś zrobić.</h1>
             <div class="intro-copy">
-              <p>Apply.</p>
-              <p>Launch.</p>
-              <p>Send the message.</p>
-              <p>Make the call.</p>
-              <p>Start the project.</p>
+              <p>Złożyć aplikację.</p>
+              <p>Wystartować.</p>
+              <p>Wysłać wiadomość.</p>
+              <p>Zadzwonić.</p>
+              <p>Zacząć projekt.</p>
             </div>
-            <h2>So why don't you?</h2>
+            <h2>To dlaczego tego nie robisz?</h2>
             <p class="quiz-description">
-              Answer 8 quick questions to discover the hidden pattern that keeps stopping you
-              right before action.
+              Odpowiedz na 8 krótkich pytań i odkryj ukryty wzorzec, który zatrzymuje cię tuż przed działaniem.
             </p>
-            <button class="primary-cta" type="button" data-begin-quiz>Start Pattern Scan</button>
+            <button class="primary-cta" type="button" data-begin-quiz>Zacznij skan</button>
           </article>
         </section>
       </section>

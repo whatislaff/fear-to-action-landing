@@ -1,0 +1,659 @@
+/* =========================================================
+   NOIR THEME: comic-noir style of the reels
+   Black #050505 / Yellow #FFD400 / White. Montserrat 900.
+   Loaded after styles.css (and quiz.css). Layout untouched.
+   ========================================================= */
+
+:root {
+  --bg: #050505;
+  --bg-secondary: #0c0c0c;
+  --ink: #ffffff;
+  --dirty-white: #f2f2f2;
+  --muted: #a9a9a9;
+  --steel: #a9a9a9;
+  --line-color: #FFD400;
+  --line: rgba(255, 212, 0, 0.45);
+  --line-strong: #FFD400;
+  --panel: #0b0b0b;
+  --panel-deep: #000000;
+  --cyan: #a9a9a9;
+  --amber: #FFD400;
+  --red: #ffffff;
+  --olive: #FFD400;
+  --yellow: #FFD400;
+  --shadow: none;
+  --comic-shadow: 10px 10px 0 rgba(255, 212, 0, 0.9);
+  --mono: "Courier Prime", "Courier New", ui-monospace, monospace;
+  --sans: "Montserrat", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body {
+  background: var(--bg);
+  font-family: var(--sans);
+}
+
+/* ---------- background: halftone + rays instead of ASCII ---------- */
+#symbol-camo-bg {
+  display: none !important;
+}
+
+body::before {
+  opacity: 0.22;
+  mix-blend-mode: normal;
+  background: radial-gradient(circle, #FFD400 1.6px, transparent 1.9px) 0 0 / 20px 20px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 55% at 50% 28%, #000 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 55% at 50% 28%, #000 0%, transparent 75%);
+}
+
+body::after {
+  opacity: 0.07;
+  background-image: repeating-conic-gradient(from 0deg at 50% 18%, #FFD400 0deg 3deg, transparent 3deg 18deg);
+}
+
+.background-overlay {
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(255, 212, 0, 0.10), transparent 45%),
+    radial-gradient(ellipse at 50% 120%, rgba(0, 0, 0, 0.9), transparent 60%);
+}
+
+/* ---------- typography ---------- */
+h1,
+h2,
+h3 {
+  font-family: var(--sans);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+h1 {
+  line-height: 0.95;
+  text-shadow: 0 0 30px #000;
+}
+
+h3 {
+  font-weight: 800;
+}
+
+p,
+li {
+  font-family: var(--sans);
+}
+
+strong {
+  color: inherit;
+}
+
+.subheadline,
+.section-heading p {
+  color: #e9e9e9;
+  font-weight: 500;
+}
+
+.microcopy,
+.price-note {
+  color: var(--muted);
+}
+
+/* ---------- labels / eyebrows: yellow pill like the reels ---------- */
+.eyebrow {
+  border: 4px solid #000;
+  border-radius: 999px;
+  padding: 8px 18px;
+  background: #FFD400;
+  color: #000 !important;
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  box-shadow: 0 0 0 3px #FFD400;
+}
+
+.panel-header,
+.card-topline,
+.status-label,
+.sequence-grid span,
+.step-grid span,
+.quiz-progress,
+.hud-topline,
+.status-grid span,
+.module-meta span,
+.contrast-panel > span {
+  font-family: var(--mono);
+  font-weight: 700;
+}
+
+.panel-header strong,
+.quiz-header-status strong {
+  color: #FFD400;
+}
+
+.hud-topline span,
+.hud-topline a,
+.back-link,
+.quiz-header-status {
+  border: 2px solid rgba(255, 212, 0, 0.55);
+  border-radius: 999px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+.hud-topline a:hover,
+.back-link:hover {
+  background: #FFD400;
+  color: #000;
+  border-color: #FFD400;
+}
+
+/* ---------- buttons: "Czytaj opis" pill ---------- */
+.primary-cta,
+.secondary-cta {
+  min-height: 60px;
+  border-radius: 999px;
+  padding: 0 32px;
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.primary-cta {
+  border: 6px solid #000;
+  background: #FFD400;
+  color: #000;
+  box-shadow: 0 0 0 4px #FFD400;
+}
+
+.primary-cta:hover,
+.primary-cta:focus-visible {
+  background: #ffe24d;
+  border-color: #000;
+  transform: translateY(-2px) scale(1.02);
+}
+
+.secondary-cta {
+  border: 4px solid #FFD400;
+  background: #000;
+  color: #FFD400;
+}
+
+.secondary-cta:hover,
+.secondary-cta:focus-visible {
+  background: #FFD400;
+  color: #000;
+  border-color: #FFD400;
+}
+
+.primary-cta:focus-visible,
+.secondary-cta:focus-visible,
+.quiz-options button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 5px;
+}
+
+/* ---------- big comic panels ---------- */
+.hero-grid,
+.offer-panel,
+.confirmation-panel,
+.belief-panel,
+.quiz-panel {
+  clip-path: none !important;
+  border: 4px solid #FFD400;
+  background:
+    radial-gradient(circle, rgba(255, 212, 0, 0.16) 1.4px, transparent 1.7px) 0 0 / 16px 16px,
+    #0a0a0a;
+  background-blend-mode: normal;
+  box-shadow: var(--comic-shadow);
+  backdrop-filter: none;
+}
+
+.hero-grid {
+  background:
+    linear-gradient(90deg, #0a0a0a 0 52%, transparent 75%),
+    radial-gradient(circle, rgba(255, 212, 0, 0.35) 1.4px, transparent 1.7px) 0 0 / 16px 16px,
+    #0a0a0a;
+}
+
+.hero-grid::before {
+  border: 2px solid rgba(255, 212, 0, 0.18);
+}
+
+.hero-grid::after {
+  background: #FFD400;
+  height: 6px;
+  opacity: 1;
+}
+
+.briefing-panel {
+  border-left: 4px solid #FFD400;
+  background: #000;
+}
+
+.scan-bar {
+  background: linear-gradient(180deg, transparent, rgba(255, 212, 0, 0.18), transparent);
+}
+
+/* ---------- regular cards ---------- */
+.quiz-card,
+.pattern-card,
+.route-card,
+.sequence-grid article,
+.step-grid article,
+.module-grid article,
+.outcome-grid article,
+.status-grid div,
+.text-panel,
+.contrast-panel,
+.price-card,
+.faq-grid article,
+.answer-option,
+.next-step-card,
+.offer-card,
+.pdf-form,
+.kit-offer,
+.product-bridge,
+.result-diagnosis,
+.fresh-pattern,
+.loop-warning {
+  border: 3px solid #FFD400;
+  border-radius: 0;
+  background: #0b0b0b;
+  box-shadow: none;
+  backdrop-filter: none;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.pattern-card:hover,
+.sequence-grid article:hover,
+.step-grid article:hover,
+.module-grid article:hover,
+.outcome-grid article:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0 #FFD400;
+}
+
+.status-grid div {
+  border-width: 2px;
+  background: #050505;
+}
+
+.status-grid strong {
+  color: #FFD400;
+  font-weight: 900;
+}
+
+.quiz-card.is-active {
+  border-color: #fff;
+  background: #000;
+  box-shadow: var(--comic-shadow);
+}
+
+.contrast-panel {
+  background:
+    radial-gradient(circle, rgba(255, 212, 0, 0.14) 1.4px, transparent 1.7px) 0 0 / 16px 16px,
+    #0a0a0a;
+}
+
+.contrast-panel > span,
+.module-meta strong,
+.sequence-grid span,
+.step-grid span {
+  color: #FFD400;
+}
+
+.pattern-card strong,
+.offer-list li strong {
+  color: #FFD400;
+}
+
+/* risk tags */
+.risk {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-weight: 700;
+}
+
+.risk-high {
+  background: #FFD400;
+  color: #000;
+  border: 2px solid #FFD400;
+}
+
+.risk-mid {
+  background: transparent;
+  color: #FFD400;
+  border: 2px solid #FFD400;
+}
+
+.risk-low {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.status-label {
+  color: #FFD400;
+}
+
+/* loop routes */
+.node-chain span {
+  border-radius: 16px;
+  font-family: var(--sans);
+  font-weight: 800;
+}
+
+.route-warning .node-chain span {
+  border: 3px dashed #fff;
+  background: #000;
+  color: #fff;
+}
+
+.route-clear .node-chain span {
+  border: 3px solid #000;
+  background: #FFD400;
+  color: #000;
+  box-shadow: 0 0 0 3px #FFD400;
+}
+
+.route-warning {
+  border-color: #fff;
+}
+
+/* quiz options */
+.quiz-options button,
+.answer-option {
+  border: 3px solid #FFD400;
+  border-radius: 0;
+  background: #000;
+  color: #fff;
+  font-family: var(--sans);
+  font-weight: 700;
+}
+
+.quiz-options button:hover,
+.answer-option:hover {
+  background: #FFD400;
+  color: #000;
+}
+
+.answer-option.is-warning {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.progress-track {
+  border: 2px solid #FFD400;
+  background: #000;
+}
+
+.progress-fill {
+  background: #FFD400;
+}
+
+/* offer / pricing */
+.value-callout strong,
+.price-lockup strong {
+  color: #FFD400;
+  font-family: var(--sans);
+  font-weight: 900;
+}
+
+.value-callout s,
+.price-lockup s {
+  color: var(--muted);
+}
+
+.offer-list li::before,
+.kit-list li::before {
+  background: #FFD400;
+  color: #000;
+}
+
+.offer-reminder strong,
+.confirmation-panel::before {
+  color: #FFD400;
+  background: #FFD400;
+}
+
+.product-showcase img {
+  border: 4px solid #FFD400;
+  box-shadow: var(--comic-shadow);
+}
+
+/* form inputs */
+.pdf-form input {
+  border: 3px solid #FFD400;
+  border-radius: 0;
+  background: #000;
+  color: #fff;
+  font-family: var(--sans);
+}
+
+.pdf-form input:focus {
+  border-color: #fff;
+  outline: none;
+}
+
+/* ---------- the agent ---------- */
+.agent-bust {
+  width: clamp(150px, 17vw, 210px);
+  margin: 0 0 14px;
+  filter: drop-shadow(8px 8px 0 rgba(255, 212, 0, 0.25));
+}
+
+.agent-bust svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.agent-bust .agent-lit {
+  animation: agentLight 8s ease-in-out infinite;
+}
+
+.agent-bust .agent-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: agentBlink 5s infinite;
+}
+
+.agent-bust .agent-glint {
+  animation: agentGlint 1.4s ease-in-out infinite;
+}
+
+.agent-bust .agent-brow {
+  animation: agentBrow 8s ease-in-out infinite;
+}
+
+@keyframes agentLight {
+  0%, 100% { transform: translateX(-30px); }
+  50% { transform: translateX(30px); }
+}
+
+@keyframes agentBlink {
+  0%, 46%, 50%, 100% { transform: scaleY(1); }
+  48% { transform: scaleY(0.1); }
+}
+
+@keyframes agentGlint {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+@keyframes agentBrow {
+  0%, 60%, 80%, 100% { transform: translateY(0); }
+  68% { transform: translateY(-14px); }
+}
+
+.quiz-card-full .agent-bust {
+  margin-bottom: 18px;
+}
+
+@media (max-width: 760px) {
+  .agent-bust {
+    width: 140px;
+  }
+
+  .hero-grid,
+  .offer-panel,
+  .confirmation-panel,
+  .quiz-panel {
+    box-shadow: 6px 6px 0 rgba(255, 212, 0, 0.9);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agent-bust * {
+    animation: none !important;
+  }
+}
+
+.contrast-panel p,
+.text-panel p,
+.offer-panel p {
+  color: #e6e6e6;
+}
+
+/* Polish copy is longer: tighter hero headline on the main page */
+body:not(.product-page) .hero h1 {
+  max-width: 11em;
+  font-size: clamp(2.8rem, 6vw, 5.4rem);
+}
+
+/* ---------- fixes: text over graphics ---------- */
+/* decorative ghost captions overlapped copy in Polish */
+.confirmation-panel::after,
+.offer-reminder {
+  display: none !important;
+}
+
+/* no halftone behind text: panels get solid fill, dots stay in page background */
+.hero-grid,
+.offer-panel,
+.confirmation-panel,
+.belief-panel,
+.quiz-panel,
+.contrast-panel {
+  background: #0a0a0a !important;
+}
+
+/* halftone only as a frame accent in the top-right corner of big panels */
+.offer-panel,
+.confirmation-panel,
+.quiz-panel {
+  position: relative;
+}
+
+.offer-panel::after,
+.quiz-panel::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 140px;
+  height: 140px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 212, 0, 0.45) 1.6px, transparent 1.9px) 0 0 / 14px 14px;
+  -webkit-mask-image: linear-gradient(225deg, #000 0%, transparent 70%);
+  mask-image: linear-gradient(225deg, #000 0%, transparent 70%);
+  z-index: 0;
+}
+
+.offer-panel > *,
+.quiz-panel > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* page background stays behind sections, quieter */
+body::before {
+  opacity: 0.16;
+}
+
+body::after {
+  opacity: 0.045;
+}
+
+/* value line wraps cleanly */
+.value-callout {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 18px;
+}
+
+.value-callout span {
+  flex: 1 1 100%;
+  font-size: 1rem !important;
+}
+
+/* button labels centred when they wrap */
+.primary-cta,
+.secondary-cta {
+  text-align: center;
+  line-height: 1.2;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+/* agent never sits under the preheadline line */
+.agent-bust + .preheadline,
+.agent-bust + .eyebrow {
+  margin-top: 6px;
+}
+
+/* clickable mini-quiz on the main page */
+.quiz-card .quiz-options button {
+  cursor: pointer;
+}
+
+.quiz-options button.is-selected {
+  background: #FFD400;
+  color: #000;
+}
+
+@media (max-width: 760px) {
+  .quiz-header-status,
+  .back-link {
+    border-radius: 14px;
+  }
+  .quiz-header-status {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* result diagnosis: readable box */
+.result-page .result-diagnosis {
+  max-width: 820px;
+  border: 3px solid #FFD400;
+  border-left-width: 10px;
+  padding: clamp(20px, 3.5vw, 32px) clamp(20px, 3.5vw, 36px);
+  background: #0b0b0b;
+}
+.result-page .result-diagnosis p {
+  margin: 0 0 14px;
+  color: #f2f2f2;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  line-height: 1.38;
+  text-wrap: pretty;
+}
+.result-page .result-diagnosis p:first-child {
+  color: #FFD400;
+  font-weight: 800;
+}
+.result-page .result-diagnosis p:last-child { margin-bottom: 0; }
+
+.spam-hint {
+  margin: -10px 0 4px;
+  max-width: 720px;
+  color: #cfcfcf;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.spam-hint strong { color: #FFD400; }

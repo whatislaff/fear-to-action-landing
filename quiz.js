@@ -27,158 +27,158 @@
 
   const questions = [
     {
-      prompt: "You have an important task you've been avoiding for a week. What usually happens first?",
+      prompt: "Masz ważne zadanie, które odkładasz od tygodnia. Co zwykle dzieje się najpierw?",
       answers: [
-        ["I start thinking through every possible outcome.", "overthinker", 2],
-        ["I open my notes, calendar, or task manager and start organizing.", "avoidantPlanner", 2],
-        ["I imagine how other people might react.", "approvalFrozen", 2],
-        ["I tell myself I need more preparation first.", "failureProofer", 2],
-        ["I suddenly feel like doing literally anything else.", "comfortEscaper", 2],
+        ["Zaczynam analizować każdy możliwy scenariusz.", "overthinker", 2],
+        ["Otwieram notatki, kalendarz albo aplikację z zadaniami i zaczynam porządkować.", "avoidantPlanner", 2],
+        ["Wyobrażam sobie, jak zareagują inni.", "approvalFrozen", 2],
+        ["Mówię sobie, że najpierw muszę się lepiej przygotować.", "failureProofer", 2],
+        ["Nagle mam ochotę robić dosłownie cokolwiek innego.", "comfortEscaper", 2],
       ],
     },
     {
-      prompt: "What's the most common excuse you tell yourself?",
+      prompt: "Jaką wymówkę mówisz sobie najczęściej?",
       answers: [
-        ['"I need to think about this more."', "overthinker", 2],
-        ['"I need a better plan."', "avoidantPlanner", 2],
-        ['"I\'m not sure how this will be received."', "approvalFrozen", 2],
-        ['"I\'m not ready yet."', "failureProofer", 2],
-        ['"I\'ll do it later."', "comfortEscaper", 2],
+        ['„Muszę to jeszcze przemyśleć.”', "overthinker", 2],
+        ['„Potrzebuję lepszego planu.”', "avoidantPlanner", 2],
+        ['„Nie wiem, jak to zostanie odebrane.”', "approvalFrozen", 2],
+        ['„Jeszcze nie jestem gotowy.”', "failureProofer", 2],
+        ['„Zrobię to później.”', "comfortEscaper", 2],
       ],
     },
     {
-      prompt: "When you postpone something important, what do you usually do instead?",
+      prompt: "Kiedy odkładasz coś ważnego, co zwykle robisz zamiast tego?",
       answers: [
-        ["Research.", "overthinker", 2],
-        ["Plan.", "avoidantPlanner", 2],
-        ["Check what other people are doing.", "approvalFrozen", 2],
-        ["Learn more before starting.", "failureProofer", 2],
-        ["Scroll, watch videos, snack, game.", "comfortEscaper", 2],
+        ["Szukam informacji.", "overthinker", 2],
+        ["Planuję.", "avoidantPlanner", 2],
+        ["Sprawdzam, co robią inni.", "approvalFrozen", 2],
+        ["Uczę się więcej, zanim zacznę.", "failureProofer", 2],
+        ["Scrolluję, oglądam filmiki, podjadam, gram.", "comfortEscaper", 2],
       ],
     },
     {
-      prompt: "Which situation feels most uncomfortable?",
+      prompt: "Która sytuacja jest dla ciebie najbardziej niekomfortowa?",
       answers: [
-        ["Making the wrong decision.", "overthinker", 2],
-        ["Acting without a clear system.", "avoidantPlanner", 2],
-        ["Being judged.", "approvalFrozen", 2],
-        ["Failing publicly.", "failureProofer", 2],
-        ["Feeling discomfort or anxiety.", "comfortEscaper", 2],
+        ["Podjęcie złej decyzji.", "overthinker", 2],
+        ["Działanie bez jasnego systemu.", "avoidantPlanner", 2],
+        ["Bycie ocenianym.", "approvalFrozen", 2],
+        ["Publiczna porażka.", "failureProofer", 2],
+        ["Uczucie dyskomfortu albo lęku.", "comfortEscaper", 2],
       ],
     },
     {
-      prompt: "Imagine nobody would judge you. What would still stop you?",
+      prompt: "Wyobraź sobie, że nikt by cię nie oceniał. Co nadal by cię zatrzymało?",
       answers: [
-        ["Uncertainty.", "overthinker", 2],
-        ["Lack of structure.", "avoidantPlanner", 2],
-        ["Choose another answer.", null, 0],
-        ["Fear of failing.", "failureProofer", 2],
-        ["Resistance and discomfort.", "comfortEscaper", 2],
+        ["Niepewność.", "overthinker", 2],
+        ["Brak struktury.", "avoidantPlanner", 2],
+        ["Wybierz inną odpowiedź.", null, 0],
+        ["Strach przed porażką.", "failureProofer", 2],
+        ["Opór i dyskomfort.", "comfortEscaper", 2],
       ],
     },
     {
-      prompt: "Which sentence describes your life best?",
+      prompt: "Które zdanie najlepiej opisuje twoje życie?",
       answers: [
-        ["I spend more time thinking than doing.", "overthinker", 3],
-        ["I have more plans than actions.", "avoidantPlanner", 3],
-        ["I worry too much about what people think.", "approvalFrozen", 3],
-        ["I wait until I'm ready.", "failureProofer", 3],
-        ["I escape uncomfortable tasks.", "comfortEscaper", 3],
+        ["Więcej myślę, niż robię.", "overthinker", 3],
+        ["Mam więcej planów niż działań.", "avoidantPlanner", 3],
+        ["Za bardzo przejmuję się tym, co myślą inni.", "approvalFrozen", 3],
+        ["Czekam, aż będę gotowy.", "failureProofer", 3],
+        ["Uciekam od niekomfortowych zadań.", "comfortEscaper", 3],
       ],
     },
     {
-      prompt: "What happens right before you finally act?",
+      prompt: "Co dzieje się tuż przed tym, jak w końcu działasz?",
       answers: [
-        ["I become mentally exhausted from thinking.", "overthinker", 2],
-        ["I finally stop planning.", "avoidantPlanner", 2],
-        ["I stop caring what people think.", "approvalFrozen", 2],
-        ["I accept I won't feel fully ready.", "failureProofer", 2],
-        ["I force myself through discomfort.", "comfortEscaper", 2],
+        ["Jestem psychicznie wyczerpany myśleniem.", "overthinker", 2],
+        ["W końcu przestaję planować.", "avoidantPlanner", 2],
+        ["Przestaję przejmować się tym, co myślą inni.", "approvalFrozen", 2],
+        ["Akceptuję, że nie poczuję się w pełni gotowy.", "failureProofer", 2],
+        ["Przepycham się przez dyskomfort.", "comfortEscaper", 2],
       ],
     },
     {
-      prompt: "Which statement feels most true?",
+      prompt: "Które stwierdzenie wydaje ci się najbardziej prawdziwe?",
       answers: [
-        ["I get trapped in possibilities.", "overthinker", 4],
-        ["I hide inside preparation.", "avoidantPlanner", 4],
-        ["I freeze when I feel observed.", "approvalFrozen", 4],
-        ["I delay action until I feel confident.", "failureProofer", 4],
-        ["I escape discomfort instead of facing it.", "comfortEscaper", 4],
+        ["Utykam w możliwościach.", "overthinker", 4],
+        ["Chowam się w przygotowaniach.", "avoidantPlanner", 4],
+        ["Zamieram, kiedy czuję, że ktoś patrzy.", "approvalFrozen", 4],
+        ["Odkładam działanie, aż poczuję się pewnie.", "failureProofer", 4],
+        ["Uciekam od dyskomfortu, zamiast się z nim zmierzyć.", "comfortEscaper", 4],
       ],
     },
   ];
 
   const results = {
     overthinker: {
-      title: "Overthinker",
-      status: "UNCERTAINTY LOOP",
+      title: "Wieczny Analityk",
+      status: "PĘTLA NIEPEWNOŚCI",
       diagnosis: [
-        "You don't freeze because you lack intelligence.",
-        "You freeze because your brain tries to think its way into certainty before you act.",
+        "Nie zamierasz dlatego, że brakuje ci inteligencji.",
+        "Zamierasz, bo twój mózg próbuje wymyślić sobie pewność, zanim zaczniesz działać.",
       ],
       prompt: [
-        "Name the decision.",
-        "Choose the smallest reversible move.",
-        "Act before certainty has time to rebuild the loop.",
+        "Nazwij decyzję.",
+        "Wybierz najmniejszy ruch, który da się cofnąć.",
+        "Działaj, zanim potrzeba pewności zdąży odbudować pętlę.",
       ],
     },
     avoidantPlanner: {
-      title: "Avoidant Planner",
-      status: "PREPARATION LOOP",
+      title: "Planista-Uciekinier",
+      status: "PĘTLA PRZYGOTOWAŃ",
       diagnosis: [
-        "Planning gives you temporary relief.",
-        "But when planning replaces contact with reality, it becomes avoidance in disguise.",
+        "Planowanie daje ci chwilową ulgę.",
+        "Ale kiedy plan zastępuje kontakt z rzeczywistością, staje się zamaskowanym unikaniem.",
       ],
       prompt: [
-        "Close the plan.",
-        "Make one real-world contact with the task.",
-        "Let reality update the plan after movement starts.",
+        "Zamknij plan.",
+        "Zrób jeden prawdziwy krok w stronę zadania.",
+        "Pozwól, żeby rzeczywistość poprawiła plan, kiedy już ruszysz.",
       ],
     },
     approvalFrozen: {
-      title: "Approval-Frozen",
-      status: "VISIBILITY FREEZE",
+      title: "Zamrożony Oceną",
+      status: "ZAMROŻENIE NA WIDOKU",
       diagnosis: [
-        "You're not waiting for clarity.",
-        "You're waiting for permission to move.",
+        "Nie czekasz na jasność.",
+        "Czekasz na pozwolenie, żeby ruszyć.",
       ],
       prompt: [
-        "Separate feedback from permission.",
-        "Take the move that can be corrected later.",
-        "Build proof that visibility is survivable.",
+        "Oddziel opinię innych od pozwolenia.",
+        "Zrób ruch, który można później poprawić.",
+        "Zbieraj dowody, że bycie widocznym da się przeżyć.",
       ],
     },
     failureProofer: {
-      title: "Failure-Proofer",
-      status: "READINESS LOCK",
+      title: "Asekurant",
+      status: "BLOKADA GOTOWOŚCI",
       diagnosis: [
-        "You're trying to prevent pain before it happens.",
-        "But the more you try to make action risk-free, the harder it becomes to act.",
+        "Próbujesz zapobiec bólowi, zanim się pojawi.",
+        "Ale im bardziej chcesz, żeby działanie było bez ryzyka, tym trudniej ci działać.",
       ],
       prompt: [
-        "Define the survivable version of the mistake.",
-        "Lower the stakes of the first move.",
-        "Use action to collect evidence instead of demanding proof first.",
+        "Określ wersję błędu, którą da się przeżyć.",
+        "Obniż stawkę pierwszego ruchu.",
+        "Zbieraj dowody działaniem, zamiast najpierw żądać pewności.",
       ],
     },
     comfortEscaper: {
-      title: "Comfort Escaper",
-      status: "RELIEF ROUTE",
+      title: "Uciekinier w Komfort",
+      status: "DROGA ULGI",
       diagnosis: [
-        "You don't avoid because you don't care.",
-        "You avoid because comfort gives your nervous system a fast exit from pressure.",
+        "Nie unikasz dlatego, że ci nie zależy.",
+        "Unikasz, bo komfort daje twojemu układowi nerwowemu szybkie wyjście spod presji.",
       ],
       prompt: [
-        "Delay the escape by ten minutes.",
-        "Reset the body before negotiating with the task.",
-        "Start with a move small enough to survive discomfort.",
+        "Odłóż ucieczkę o dziesięć minut.",
+        "Zresetuj ciało, zanim zaczniesz negocjować z zadaniem.",
+        "Zacznij od ruchu na tyle małego, żeby przetrwać dyskomfort.",
       ],
       copy: [
-        "You don't run from work.",
-        "You run from discomfort.",
-        "Scrolling, YouTube, food, games, random tasks — they're not the problem.",
-        "They're the escape route.",
-        "Your challenge is learning how to stay with discomfort long enough to take one small action.",
+        "Nie uciekasz od pracy.",
+        "Uciekasz od dyskomfortu.",
+        "Scrollowanie, YouTube, jedzenie, gry, przypadkowe zadania: to nie one są problemem.",
+        "To droga ucieczki.",
+        "Twoje wyzwanie to nauczyć się zostać z dyskomfortem na tyle długo, żeby zrobić jeden mały ruch.",
       ],
     },
   };
@@ -227,6 +227,12 @@
     renderQuestion();
   });
 
+  // Started from the main page mini-quiz: skip the intro screen
+  if (new URLSearchParams(window.location.search).get("start") === "1") {
+    state.index = 0;
+    renderQuestion();
+  }
+
   function renderQuestion() {
     const question = questions[state.index];
     const questionNumber = state.index + 1;
@@ -234,7 +240,7 @@
     updateProgress(questionNumber);
 
     screen.innerHTML = `
-      <p class="eyebrow">QUESTION ${questionNumber} / ${questions.length}</p>
+      <p class="eyebrow">PYTANIE ${questionNumber} / ${questions.length}</p>
       <h1>${question.prompt}</h1>
       <div class="answer-grid">
         ${question.answers
@@ -282,29 +288,27 @@
 
     screen.innerHTML = `
       <div class="email-gate">
-        <p class="eyebrow">RESULT READY</p>
-        <h1>You're not lazy. Your results show a specific freeze pattern.</h1>
+        <p class="eyebrow">WYNIK GOTOWY</p>
+        <h1>Nie jesteś leniwy. Twoje odpowiedzi pokazują konkretny wzorzec zamrożenia.</h1>
         <p class="gate-subheadline">
-          Your result is ready. Enter your email to unlock the full breakdown.
+          Twój wynik jest gotowy. Podaj e-mail, żeby odblokować pełną analizę.
         </p>
         <p class="gate-description">
-          I'll send you your free PDF breakdown, including what your pattern means, why you get
-          stuck, and the first step to interrupt it.
+          Wyślę ci darmową analizę w PDF: co oznacza twój wzorzec, dlaczego utykasz i jaki jest pierwszy krok, żeby go przerwać.
         </p>
       </div>
       <form class="pdf-form pdf-form-gate" data-pdf-form data-result-key="${resultKey}">
         <label>
-          <span>Email address</span>
-          <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required />
+          <span>Adres e-mail</span>
+          <input type="email" name="email" placeholder="Wpisz swój e-mail" autocomplete="email" required />
         </label>
-        <button class="primary-cta" type="submit">Unlock My Freeze Pattern</button>
+        <button class="primary-cta" type="submit">Odblokuj mój wzorzec</button>
         <p class="gate-trust">
-          No spam. Just your quiz result, your free PDF, and practical tools for breaking the
-          freeze loop.
+          Zero spamu. Tylko twój wynik, darmowy PDF i praktyczne narzędzia do przerwania pętli zamrożenia.
         </p>
         <p class="pdf-form-status" data-email-status aria-live="polite"></p>
       </form>
-      <button class="secondary-cta restart-button" type="button" data-restart>Restart Scan</button>
+      <button class="secondary-cta restart-button" type="button" data-restart>Zacznij od nowa</button>
     `;
 
     screen.querySelector("[data-pdf-form]")?.addEventListener("submit", submitPdfForm);
@@ -321,7 +325,7 @@
     const resultKey = form.dataset.resultKey || state.resultKey;
 
     if (!email || !form.checkValidity()) {
-      status.textContent = "Enter a valid email address to receive the report.";
+      status.textContent = "Podaj poprawny adres e-mail, żeby otrzymać raport.";
       return;
     }
 
@@ -333,7 +337,7 @@
     form.classList.add("is-loading");
     form.classList.remove("is-submitted");
     submitButton.disabled = true;
-    status.textContent = "Unlocking your result...";
+    status.textContent = "Odblokowuję twój wynik...";
 
     try {
       const response = await fetch(N8N_WEBHOOK_URL, {
@@ -361,14 +365,15 @@
   function renderUnlockedResult(resultKey, email, deliveryConfirmed) {
     const result = results[resultKey];
     const confirmationText = deliveryConfirmed
-      ? "Your free PDF breakdown is on the way."
-      : "Your result is unlocked. PDF delivery could not be confirmed from this browser.";
+      ? "Twoja darmowa analiza PDF jest już w drodze."
+      : "Wynik odblokowany. Nie udało się potwierdzić wysyłki PDF z tej przeglądarki.";
 
     screen.innerHTML = `
       <section class="result-page">
         <p class="delivery-confirmation">${confirmationText}</p>
-        <p class="eyebrow">PATTERN UNLOCKED</p>
-        <h1>Your Freeze Pattern: ${result.title}</h1>
+        ${deliveryConfirmed ? '<p class="spam-hint">Nie widzisz maila w ciągu kilku minut? Sprawdź folder <strong>Spam</strong> i <strong>Oferty</strong>, a potem oznacz wiadomość jako „To nie spam”.</p>' : ""}
+        <p class="eyebrow">WZORZEC ODBLOKOWANY</p>
+        <h1>Twój wzorzec zamrożenia: ${result.title}</h1>
         <div class="result-status">${result.status}</div>
 
         <div class="result-diagnosis">
@@ -376,13 +381,12 @@
         </div>
 
         <section class="next-step-card" aria-labelledby="next-step-title">
-          <p class="eyebrow">NEXT STEP</p>
-          <h2 id="next-step-title">Now you know how you freeze. The next step is knowing what to do when it happens.</h2>
+          <p class="eyebrow">NASTĘPNY KROK</p>
+          <h2 id="next-step-title">Wiesz już, jak zamierasz. Następny krok to wiedzieć, co zrobić, kiedy to się dzieje.</h2>
           <p>
-            I made a practical instruction for that exact moment: the Fear-to-Action Repair Kit.
-            It is the guide to open when you understand the pattern, but still need a first move.
+            Przygotowałem praktyczną instrukcję właśnie na ten moment: Zestaw Naprawczy Fear-to-Action. To przewodnik, po który sięgasz, kiedy rozumiesz swój wzorzec, ale wciąż potrzebujesz pierwszego ruchu.
           </p>
-          <a class="primary-cta" href="${REPAIR_KIT_URL}">Open the Fear-to-Action Repair Kit</a>
+          <a class="primary-cta" href="${REPAIR_KIT_URL}">Otwórz Zestaw Naprawczy Fear-to-Action</a>
         </section>
       </section>
     `;
@@ -455,12 +459,12 @@
   function updateProgress(step) {
     const totalSteps = questions.length + 1;
     const percent = Math.min(100, Math.round((step / totalSteps) * 100));
-    const label = step > questions.length ? "RESULT" : step === 0 ? "INTRO" : `Q${step}`;
+    const label = step > questions.length ? "WYNIK" : step === 0 ? "START" : `P${step}`;
 
     progressFill.style.width = `${percent}%`;
     progressPercent.textContent = `${percent}%`;
     progressLabel.textContent = label;
-    stepLabel.textContent = step > questions.length ? "Result" : `Checkpoint ${step}`;
+    stepLabel.textContent = step > questions.length ? "Wynik" : `Etap ${step}`;
 
   }
 })();
